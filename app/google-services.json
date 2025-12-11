@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "373695315272",
+    "project_id": "fichero-c1d32",
+    "storage_bucket": "fichero-c1d32.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:373695315272:android:b1373d9ccf64c92b9b077d",
+        "android_client_info": {
+          "package_name": "edu.itvo.fichero"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBYTMniJfWYbPZoYkRbKa8Z-Pxf2U5JWbc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
